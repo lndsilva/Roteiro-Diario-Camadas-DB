@@ -3,11 +3,14 @@ import controller from '../controllers/registrosController.js'
 
 const router = Router()
 
+//Registro diário
 router.get('/', controller.listar)
 router.get('/:codReg', controller.listarPorId)
 router.post('/', controller.cadastrar)
 router.put('/:codReg', controller.alterar)
 router.delete('/:codReg', controller.excluir)
+
+
 
 
 export default router

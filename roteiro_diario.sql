@@ -14,6 +14,20 @@ atividade varchar(100) not null,
 status_atv varchar(50),
 primary key(codReg));
 
+create table tbInstrutores(
+codInst int not null auto_increment,
+nome_inst varchar(100),
+especialidade varchar(100),
+telefone varchar(20),
+primary key(codInst));
+
+create table tbEquipamentos(
+codEquip int not null auto_increment,
+nome_equip varchar(100),
+quantidade int,
+status_equip varchar(50),
+primary key(codEquip));
+
 -- visualizando as tabelas criadas
 show tables;
 
